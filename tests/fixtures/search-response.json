@@ -1,0 +1,41 @@
+{
+  "total_results": 2,
+  "num_pages": 1,
+  "cur_page": 0,
+  "per_page": 100,
+  "search_query": "red cross",
+  "selected_state": null,
+  "selected_ntee": null,
+  "selected_code": null,
+  "organizations": [
+    {
+      "ein": 530196605,
+      "strein": "53-0196605",
+      "name": "AMERICAN NATIONAL RED CROSS",
+      "sub_name": null,
+      "city": "WASHINGTON",
+      "state": "DC",
+      "ntee_code": "M20",
+      "raw_ntee_code": "M20",
+      "subseccd": 3,
+      "has_subseccd": true,
+      "have_filings": true,
+      "have_extracts": true,
+      "have_pdfs": true,
+      "score": 19.83
+    },
+    {
+      "ein": 941170304,
+      "strein": "94-1170304",
+      "name": "AMERICAN RED CROSS BAY AREA CHAPTER",
+      "sub_name": null,
+      "city": "OAKLAND",
+      "state": "CA",
+      "ntee_code": "M20",
+      "subseccd": 3,
+      "has_subseccd": true,
+      "have_filings": true,
+      "score": 12.45
+    }
+  ]
+}

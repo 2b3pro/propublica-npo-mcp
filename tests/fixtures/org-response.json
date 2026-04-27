@@ -1,0 +1,65 @@
+{
+  "organization": {
+    "ein": 530196605,
+    "strein": "53-0196605",
+    "name": "AMERICAN NATIONAL RED CROSS",
+    "address": "431 18TH ST NW",
+    "city": "WASHINGTON",
+    "state": "DC",
+    "zipcode": "20006-5310",
+    "subsection_code": 3,
+    "ruling_date": "1938-03-01",
+    "ntee_code": "M20",
+    "classification_codes": "1000",
+    "have_filings": true,
+    "have_pdfs": true
+  },
+  "filings_with_data": [
+    {
+      "tax_prd": 202206,
+      "tax_prd_yr": 2022,
+      "formtype": 0,
+      "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=2022_red_cross.pdf",
+      "totrevenue": 3500000000,
+      "totfuncexpns": 3300000000,
+      "totassetsend": 4200000000,
+      "totnetassetend": 1800000000,
+      "compnsatncurrofcr": 750000,
+      "noemplyeesw3cnt": 18000
+    },
+    {
+      "tax_prd": 202106,
+      "tax_prd_yr": 2021,
+      "formtype": 0,
+      "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=2021_red_cross.pdf",
+      "totrevenue": 3200000000,
+      "totfuncexpns": 3100000000,
+      "totassetsend": 4000000000,
+      "totnetassetend": 1700000000,
+      "compnsatncurrofcr": 720000,
+      "noemplyeesw3cnt": 17500
+    },
+    {
+      "tax_prd": 202006,
+      "tax_prd_yr": 2020,
+      "formtype": 0,
+      "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=2020_red_cross.pdf",
+      "totrevenue": null,
+      "totfuncexpns": 3000000000,
+      "totassetsend": 3900000000,
+      "totnetassetend": null,
+      "compnsatncurrofcr": 700000,
+      "noemplyeesw3cnt": 17000
+    }
+  ],
+  "filings_without_data": [
+    {
+      "tax_prd": 201906,
+      "tax_prd_yr": 2019,
+      "formtype": 0,
+      "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=2019_red_cross.pdf"
+    }
+  ],
+  "data_source": "IRS Form 990 data",
+  "api_version": "2"
+}
